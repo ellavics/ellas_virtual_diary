@@ -19,14 +19,25 @@
             font-size: 16px;
         }
 
-        body {
-            background: linear-gradient(white 60%, lavenderblush);
-            color: #5b3e22;
-            font-family: 'cafesweet';
-            font-size: 80%;
-            margin: 0;
-            padding: 0;
-        }
+         body {
+    background: linear-gradient(white 60%, lavenderblush);
+    background-attachment: fixed;
+    color: #5b3e22;
+    -webkit-font-smoothing: antialiased;
+    font-family: 'cafesweet';
+    font-size: 80%;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+    opacity: 0;
+    animation: page-fade-in 1s ease forwards;
+  }
+
+  @keyframes page-fade-in {
+    from { opacity: 0; transform: translateY(6px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+
 
         button {
             font-family: 'cafesweet';
@@ -76,39 +87,38 @@
         }
 
         .page-center {
-            position: relative;
-            z-index: 1;
-            min-height: 100vh;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            padding: 60px 4vw 40px;
-        }
+    position: relative;
+    z-index: 1;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 60px 4vw 40px;
+  }
 
-        .three-col-layout {
-            display: flex;
-            align-items: center;
-            gap: 40px;
-            width: fit-content;
-            max-width: 900px;
-        }
+  .three-col-layout {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    width: fit-content;
+    max-width: 900px;
+  }
+
 .description-col {
-    width: 300px;
-    font-family: 'cafesweet';
-    font-size: 14px;
-    line-height: 1.6;
-    color: #5b3e22;
+    width: 220px;
+    flex-shrink: 0;
+    text-align: left;
 }
 
 .description-col h2 {
-    font-size: .85rem;
-    font-weight: 500;
-    margin-bottom: 10px;
+    text-align: left;
 }
 
 .description-col p {
-    margin-bottom: 12px;
+    font-size: .75rem;
+    line-height: 1.7;
+    margin: 0 0 6px 0;
 }
     </style>
 
@@ -153,8 +163,7 @@
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠑⣶⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
 ⠀⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⢗⢄⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠙⢽⣤⡀⡀⠀⠀⠀⠀⠀⠀⠀⠀
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
-⠈⠘⢳⠦⡀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠘⢳⠦⡀
     </pre>
 <div class="page-centre">
   <div class="three-col-layout">
