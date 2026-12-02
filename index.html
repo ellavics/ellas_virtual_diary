@@ -26,8 +26,20 @@
             font-size: 80%;
             margin: 0;
             padding: 0;
-        }
+       animation: page-fade-in 5s ease forwards;
+}
+/* Claude for Animation*/
+@keyframes page-fade-in {
+    0% {
+        opacity: 0;
+        transform: translateY(6px);
+    }
 
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
         button {
             font-family: 'cafesweet';
         }
@@ -114,6 +126,33 @@
     left: 50%;
     transform: translate(-50%, -50%);
 }
+      .right-column {
+    position: absolute;
+    top: 50%;
+    left: 110%;
+    transform: translateY(-50%);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.right-column img {
+    width: 150px;
+    height: auto;
+}
+    .curve-top {
+    transform: translateX(-45px);
+}
+
+.curve-middle {
+    transform: translateX(0);
+}
+
+.curve-bottom {
+    transform: translateX(-45px);
+}
     </style>
 
 </head>
@@ -167,6 +206,19 @@
   <div class="center-image">
     <img src="clouds.gif" alt="Clouds">
      <img src="download20261103160311.png" class="top-image" alt="Ella Pixelated">
+    <div class="right-column">
+    <img src="image-removebg-preview%20(1).png" class="curve-top" alt="Pixelated Laptop">
+    <img src="image-removebg-preview.png" class="curve-middle" alt="Pixelated Book">
+    <img src="image-removebg-preview%20(2).png" class="curve-bottom" alt="Pixelated Camera">
 </div>
+</div>
+  <!-- (c) Music code by isntshelovely (https://layouts.spacehey.com/layout?id=105715) -->
+  <iframe
+    width="0"
+    height="0"
+    src="https://www.youtube.com/embed/7uxjK7xdkyg?autoplay=1&loop=1&playlist=7uxjK7xdkyg"
+    allow="autoplay"
+    style="display: none;">
+</iframe>
 </body>
 </html>
