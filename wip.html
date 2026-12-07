@@ -4,25 +4,24 @@
     <title>Under Construction Page</title>
   </head>
   <style>
-        @font-face {
-            font-family: cafesweet;
-            src: url("https://neant.neocities.org/fonts/CafeSweet.ttf");
-        }
+       @font-face {
+  font-family: cafesweet;
+  src: url("cafesweet.ttf") format("truetype");
+}
     
-    html, body {
-      height: 100%;
-      margin: 0;
-    }
-
-        body {
-            display: flex;
+    body {
+            background: linear-gradient(white 30%, lavenderblush);
+            color: #5b3e22;
+            font-family: 'cafesweet';
+            font-size: 80%;
+      display: flex;
       flex-direction: column;
       justify-content: center;
       align-items: center;
       gap: 16px;
-      background: linear-gradient(white 30%, lavenderblush);
-      color: #5b3e22;
-      font-family: 'cafesweet';
+            margin: 0;
+            padding: 0;
+          min-height: 100vh;
        animation: page-fade-in 5s ease forwards;
 }
 /* Claude for Animation*/
@@ -31,18 +30,54 @@
     100% { opacity: 1; }
 }
           img {
-      max-width: 20%;
+      max-width: 50%;
       height: auto;
     }
-    
-    .construction-text {
-      font-size: 1.5rem;
-      text-align: center;
-      margin: 0;
+
+   .construction-text {
+      font-family: 'cafesweet', sans-serif;
+  font-size: 1.5rem;
+  text-align: center;
+  white-space: nowrap;
+  margin: 0;
+    }
+    .back-button {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  text-decoration: none;
+}
+
+.back-button img {
+  width: 60px;
+  max-width: none;
+  height: auto;
+}
+
+.back-text {
+  font-size: 1rem;
+  color: #5b3e22;
+  white-space: nowrap;
+  opacity: 0; 
+}
+    .back-button:hover img {
+  opacity: 0.8;
+}
+   .back-button:hover .back-text {
+  opacity: 1;
     }
   </style>
   <body>
 <img src="construction.gif" alt="Construction sign">
-  <p class="construction-text">under construction</p>
+  <p class="construction-text">Under construction...</p>
+    
+    <a href="index.html" class="back-button">
+  <img src="car.png" alt="pixelated red car">
+  <span class="back-text">Go back?</span>
+</a>
   </body>
 </html>
