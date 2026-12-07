@@ -153,6 +153,66 @@
 .curve-bottom {
     transform: translateX(-45px);
 }
+      a img:hover {
+  opacity: 0.8;
+}
+   .aboutme {
+  position: relative;
+  display: inline-block;
+} 
+      
+.aboutme-text {
+   position: absolute;
+    top: -15%;
+    left: 25%;
+    transform: translate(-50%, -50%);
+    width: 100%;
+    text-align: center;
+    pointer-events: none;
+    opacity: 0;
+    transition: 0.2s;
+   font-family: 'pfpixel', monospace;
+    font-size: 0.8rem;
+}
+
+.aboutme:hover .aboutme-text {
+  visibility: visible;
+ opacity: 1;
+}
+      .blog-text {
+        top: 15%;
+  left: 50%;
+      position: absolute;
+  transform: translate(-50%, -50%);
+  width: 100%;
+  text-align: center;
+  pointer-events: none;
+  opacity: 0;
+  transition: 0.2s;
+  font-family: 'pfpixel', monospace;
+  font-size: 0.8rem;
+      }
+.gallery-text {
+ top: 15%;
+  left: 25%;
+  position: absolute;
+  transform: translate(-50%, -50%);
+  width: 100%;
+  text-align: center;
+  pointer-events: none;
+  opacity: 0;
+  transition: 0.2s;
+  font-family: 'pfpixel', monospace;
+  font-size: 0.8rem;
+}
+
+
+
+.aboutme:hover .blog-text,
+.aboutme:hover .gallery-text {
+  opacity: 1;
+}
+      
     </style>
 
 </head>
@@ -207,9 +267,27 @@
     <img src="clouds.gif" alt="Clouds">
      <img src="download20261103160311.png" class="top-image" alt="Ella Pixelated">
     <div class="right-column">
-    <img src="laptop.jpg" class="curve-top" alt="Pixelated Laptop">
-    <img src="image-removebg-preview.png" class="curve-middle" alt="Pixelated Book">
-    <img src="camera.png" class="curve-bottom" alt="Pixelated Camera">
+   <div class="aboutme">
+     
+    <a href="about-me.html">
+      <img src="laptop.jpg" class="curve-top" alt="Pixelated Laptop">
+    </a>
+    <span class="aboutme-text">About Me</span>
+  </div>
+
+  <div class="aboutme">
+    <a href="wip.html">
+      <img src="image-removebg-preview.png" class="curve-middle" alt="Pixelated Book">
+    </a>
+    <span class="blog-text">Blog</span>
+  </div>
+
+  <div class="aboutme">
+    <a href="wip.html">
+      <img src="camera.png" class="curve-bottom" alt="Pixelated Camera">
+    </a>
+    <span class="gallery-text">Gallery</span>
+  </div>
 </div>
 </div>
   <!-- (c) Music code by isntshelovely (https://layouts.spacehey.com/layout?id=105715) -->
