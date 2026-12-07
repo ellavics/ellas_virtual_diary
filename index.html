@@ -4,16 +4,15 @@
     <meta charset="UTF-8">
     <title>Ella's Online Diary</title>
     <style>
+      @font-face {
+  font-family: pfpixel;
+  src: url("pfpixelscript.ttf") format("truetype");
+}
 
-        @font-face {
-            font-family: pfpixel;
-            src: url("https://neant.neocities.org/fonts/PF%20Pixelscript%20Pro%20Regular.ttf");
-        }
-
-        @font-face {
-            font-family: cafesweet;
-            src: url("https://neant.neocities.org/fonts/CafeSweet.ttf");
-        }
+@font-face {
+  font-family: cafesweet;
+  src: url("cafesweet.ttf") format("truetype");
+}
 
         html {
             font-size: 16px;
@@ -34,9 +33,6 @@
      0%   { opacity: 0; }
     100% { opacity: 1; }
 }
-        button {
-            font-family: 'cafesweet';
-        }
 
         a {
             text-decoration: none;
@@ -167,6 +163,7 @@
     transition: 0.2s;
    font-family: 'pfpixel', monospace;
     font-size: 0.8rem;
+  white-space: nowrap;
 }
 
 .aboutme:hover .aboutme-text {
@@ -174,7 +171,7 @@
  opacity: 1;
 }
       .blog-text {
-        top: 15%;
+        top: 10%;
   left: 50%;
       position: absolute;
   transform: translate(-50%, -50%);
@@ -188,7 +185,7 @@
       }
       
 .gallery-text {
- top: 15%;
+ top: 10%;
   left: 25%;
   position: absolute;
   transform: translate(-50%, -50%);

@@ -1,9 +1,48 @@
 <!DOCTYPE html>
 <html lang="en-US">
   <head>
-    <title>Untitled</title>
+    <title>Under Construction Page</title>
   </head>
+  <style>
+        @font-face {
+            font-family: cafesweet;
+            src: url("https://neant.neocities.org/fonts/CafeSweet.ttf");
+        }
+    
+    html, body {
+      height: 100%;
+      margin: 0;
+    }
+
+        body {
+            display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      gap: 16px;
+      background: linear-gradient(white 30%, lavenderblush);
+      color: #5b3e22;
+      font-family: 'cafesweet';
+       animation: page-fade-in 5s ease forwards;
+}
+/* Claude for Animation*/
+@keyframes page-fade-in {
+     0%   { opacity: 0; }
+    100% { opacity: 1; }
+}
+          img {
+      max-width: 20%;
+      height: auto;
+    }
+    
+    .construction-text {
+      font-size: 1.5rem;
+      text-align: center;
+      margin: 0;
+    }
+  </style>
   <body>
-    <p>hi</p>
+<img src="construction.gif" alt="Construction sign">
+  <p class="construction-text">under construction</p>
   </body>
 </html>
