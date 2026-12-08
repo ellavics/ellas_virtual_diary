@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>bag test</title>
+<style>
+  body { margin: 0; min-height: 100vh; }
+
+  .bag-section {
+    position: fixed;
+    right: 8vw;
+    top: 50%;
+    transform: translateY(-50%);
+    text-align: center;
+  }
+  .bag-section h2 { margin: 10px 0 0; color: #5a4a42; }
+
+  .bag-wrap {
+    position: relative;
+    width: 520px;
+    height: 300px;
+    margin: 0 auto;
+  }
+
+  .bag-button {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 200px;
+    padding: 0;
+    border: none;
+    background: none;
+    cursor: pointer;
+    transform: translate(-50%, -50%);
+    transition: transform 0.2s;
+    z-index: 2;
+  }
+  .bag-button:hover { transform: translate(-50%, -50%) scale(1.05); }
+  .bag-button img { width: 100%; height: auto; display: block; image-rendering: pixelated; }
+
+  .bag-item {
+    position: absolute;
+    top: 50%;
+    width: 90px;
+    transform: translate(-50%, -50%) scale(0.8);
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.4s ease, transform 0.4s ease;
+  }
+  .bag-item img { width: 100%; height: auto; display: block; image-rendering: pixelated; }
+
+  .bag-area-taco { left: 12%; }
+  .bag-area-cat  { left: 88%; }
+
+  .bag-wrap.open .bag-item {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1);
+    pointer-events: auto;
+  }
+
+  .bag-item span {
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    margin-top: 6px;
+    padding: 3px 10px;
+    white-space: nowrap;
+    background: #fff;
+    border: 1px solid #e8b4b8;
+    border-radius: 10px;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.2s;
+  }
+  .bag-item:hover span, .bag-item:focus span { opacity: 1; }
+</style>
+</head>
+<body>
+
+<div class="bag-section">
+  <div class="bag-wrap">
+    <button class="bag-button" onclick="this.parentElement.classList.toggle('open')">
+      <img src="bag.png" alt="pixelated purse">
+    </button>
+
+    <div class="bag-item bag-area-taco" tabindex="0">
+      <img src="taco.png" alt="pixelated taco">
+      <span>tacobell.</span>
+    </div>
+
+    <div class="bag-item bag-area-cat" tabindex="0">
+      <img src="cat.png" alt="pixelated cat">
+      <span>my cat!</span>
+    </div>
+  </div>
+  <h2>what's in my bag?</h2>
+</div>
+
+</body>
+</html>

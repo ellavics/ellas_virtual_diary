@@ -3,7 +3,241 @@
   <head>
     <title>About me</title>
   </head>
+  <style>
+       @font-face {
+  font-family: cafesweet;
+  src: url("cafesweet.ttf") format("truetype");
+}
+        @font-face {
+  font-family: pfpixel;
+  src: url("pfpixelscript.ttf") format("truetype");
+}
+    
+    body {
+            background: linear-gradient(white 30%, #ffffed);
+            color: #5b3e22;
+            font-family: 'cafesweet';
+            font-size: 80%;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      gap: 16px;
+            margin: 0;
+            padding: 0;
+          min-height: 100vh;
+       animation: page-fade-in 5s ease forwards;
+}
+/* Claude for Animation*/
+@keyframes page-fade-in {
+     0%   { opacity: 0; }
+    100% { opacity: 1; }
+}
+a {
+            text-decoration: none;
+            color: rosybrown;
+        }
+    
+        h2 {
+            font-family: 'pfpixel';
+            font-weight: 500;
+            text-align: left;
+            font-size: 1.5rem;
+        }
+    .back-button {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  text-decoration: none;
+}
+
+.back-button img {
+  width: 60px;
+  max-width: none;
+  height: auto;
+}
+
+.back-text {
+  font-size: 1rem;
+  color: #5b3e22;
+  white-space: nowrap;
+  opacity: 0; 
+}
+   .back-button:hover .back-text {
+  opacity: 1;
+    }
+      #ascii-bg {
+            position: absolute;
+bottom: 150px;
+    left: 575px;
+            transform: translateY(-50%);
+            margin: 0;
+            font-family: 'cafesweet';
+       font-size: 7px;
+    line-height: 1.2;
+            letter-spacing: 0;
+            color: #5b3e22;
+            opacity: 0.5;
+        }
+    .aboutme {
+   position: fixed;
+  left: 75px;
+  top: 55%;
+  transform: translateY(-50%)
+    }
+    
+    .aboutme img {
+      width: 650px;
+  height: auto;
+  display: block;
+    }
+    .aboutme-title {
+       position: absolute;
+  top: -75px;
+  left: 45px;
+    }
+     .bag-section {
+    position: fixed;
+    right: 8vw;
+    top: 45%;
+    transform: translateY(-50%);
+  }
+  .bag-section h2 { 
+    margin: 50px; 
+   color: rosybrown;
+    font-size: 1rem;
+   text-align: center;
+    }
+
+  .bag-wrap {
+    position: relative;
+    width: 520px;
+    height: 400px;
+  }
+
+.bag-button {
+  position: relative;
+  display: block;
+  width: 600px;
+  max-width: 100%;
+  padding: 0;
+  border: none;
+  background: none;
+  cursor: pointer;
+  transition: transform 0.2s;
+  z-index: 1;
+}
+.bag-button:hover { transform: scale(1.03); }
+.bag-button img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+  .bag-item {
+  position: absolute;
+  width: 110px;
+  transform: translate(-50%, -50%) scale(0.8);
+  opacity: 0;
+  transition: opacity 0.4s ease, transform 0.4s ease;
+  z-index: 2;
+}
+.bag-item img { width: 150%; height: auto; display: block; }
+.bag-area-taco { left: 1%; top: 55%; }
+.bag-area-cat  { left: 85%; top: 55%; }
+
+.bag-wrap.open .bag-item {
+  opacity: 1;
+}
+
+  .bag-item span {
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    margin-top: 6px;
+    padding: 3px 10px;
+    white-space: nowrap;
+    opacity: 0;
+    transition: opacity 0.2s;
+    font-size: 1.5rem;
+ color: rosybrown;
+font-family: 'cafesweet';
+  }
+  .bag-item:hover span, .bag-item:focus span { opacity: 1; }
+  </style>
   <body>
-    <p>hello</p>
+     <!-- (c) ascii design from ttps://emojidb.org/symbols-emojis) -->
+<pre id="ascii-bg">
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡀⢤⠒⡉⣍⣬⣤⡦⣤⣠⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡀⣀⣀⣀⣄⣠⣀⣀⢀⣄⠳⣜⣦⠻⠙⠈⠀⠀⠀⠀⠁⠉⠒⣠⠀⠀
+⠀⣦⠙⣯⣼⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣀⣀⠤⠠⠒⠓⠉⠈⡀⣀⣀⣀⣀⠀⠀⣯⠛⡖⢿⢈⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠁⡜⠀
+⠃⡾⢀⠍⠨⠀⠀⠀⠀⡀⣀⣤⢤⠶⠒⠙⠉⠀⠀⠀⡀⢤⠓⠙⠉⠉⠉⠉⠉⠉⣿⠾⣶⣽⣤⠃⠞⣠⠀⠀⠀⠀⠀⠀⠀⠀⠀⠁⣼
+⠀⠀⠉⠚⠖⠲⠓⠛⠉⠉⠈⠀⠀⠀⠀⠀⠀⠀⡀⠣⠈⠀⠀⠀⠀⠀⠀⠀⠀⡀⢹⠀⣏⠉⠋⣿⣶⣠⠊⡠⠀⠀⠀⠀⠀⠀⠀⠀⢿
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡀⢹⠀⠀⠀⣤⣦⢠⠀⠀⠀⠀⡇⢸⠀⡇⠀⠀⠀⠙⠿⣶⢥⡼⠀⠀⠀⡀⣤⢀⣆⠘
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡇⣸⠀⠀⠀⠃⠙⢯⠀⠀⠀⠀⠀⣾⠀⠁⡸⠀⠀⠀⠁⠏⡿⣽⣾⠀⠀⡟⣿⠻⠈⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠃⡴⣠⣀⣄⢦⠘⠀⠀⠀⠀⠃⠏⣰⠀⠁⡴⠀⠀⠀⠀⠃⡟⣿⣑⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠉⠉⠈⠀⠀⠀⠀⠀⠀⠀⠀⠟⣴⠀⠁⡞⢶⠶⡷⢲⠐⠟⣾⢀⠀⢀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡉⡾⢀⠀⠏⢰⠁⠀⠀⠀⡏⣾⡿⢿⢰⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠁⠏⡰⠀⠁⡶⣠⢀⠀⠄⡿⢠⣌⠸⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠉⠞⣠⠀⠞⢡⠋⠛⡟⣿⠈⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠁⠀⠀⠃⢠⠀⠀⡟⢠⢀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢤⠲⣗⣴⠀⠀⠀⠀⡏⠀⠀⠇⢸⡎⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣧⠘⠃⠿⠛⠈⠀⠀⠀⡇⢸⠀⠀⣼⡇⢀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠁⡼⢀⠀⠀⠀⠀⠀⡀⢷⠀⠀⠀⣧⡇⠘⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠋⠶⣤⣤⣤⢶⠻⠈⠀⠀⠀⢸⡇⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡄⠸⢃⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢧⠀⢸⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡄⣦⣰⠀⠀⣆⠘⡄⠸⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠙⡿⣽⢤⠳⠉⠀⢧⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡄⠸⢀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢳⡆⠸⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡇⡘⢸⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡀⢸⢧⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣆⠘⢇⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡆⢹⠀⢸⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡇⢸⠀⡇⠈⡀⣠⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡇⣸⠀⡇⠀⠇⢿⢸⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠟⣿⢻⠙⠈⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠁⣼⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠤⡿⢀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡇⣿⣠⢀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣿⠁⠿⢸⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡇⢰⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡞⠀⠀
+⠰⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣿⠰⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢫⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣀⣤⢀⠀⠀⡄⠘⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠋⣿⣘⣀⠢⠘⠀⠀⠀
+</pre>
+    <a href="index.html" class="back-button">
+  <img src="car.png" alt="pixelated red car">
+  <span class="back-text">Go back?</span>
+</a>
+    <div class="aboutme">
+      <h2 class="aboutme-title">About Me</h2>
+     <img src="aboutme.png" alt="About me details graphic">
+      </div>
+<div class="bag-section">
+  <div class="bag-wrap">
+    <button class="bag-button" onclick="this.parentElement.classList.toggle('open')">
+      <img src="bag.png" alt="pixelated purse">
+    </button>
+
+    <div class="bag-item bag-area-taco" tabindex="0">
+      <img src="taco.png" alt="pixelated taco">
+      <span>tacobell.</span>
+    </div>
+    <div class="bag-item bag-area-cat" tabindex="0">
+      <img src="cat.png" alt="pixelated cat">
+      <span>my cat!</span>
+    </div>
+  </div>
+  <h2>what's in my bag?</h2>
+</div>
   </body>
 </html>
