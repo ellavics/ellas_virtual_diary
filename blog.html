@@ -80,6 +80,56 @@
    .back-button:hover .back-text {
   opacity: 1;
     }
+      .blog {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+  width: 90%;
+  max-width: 800px;
+  position: absolute;
+  top: 50%;
+  left: 45%;
+  transform: translate(-50%, -50%);
+  z-index: 2;
+  margin: 40px 0;   
+}
+
+.sidebar, .posts {
+  background: #e6fffd;
+  border: 2px dashed #b8c9c9;
+  border-radius: 20px;
+  padding: 20px;
+}
+
+.sidebar {
+  width: 120px;
+  text-align: center;
+}
+
+      .posts h2 {
+  font-size: .85rem;
+  margin: 6px 0 10px;
+}
+
+.date {
+  color: #a89a8a;
+  font-size: 1.2rem;
+}
+
+.small {
+  color: #b5aa9e;
+  font-size: 0.8rem;
+}
+
+.more {
+  text-align: right;
+}
+
+hr {
+  border: none;
+  border-top: 2px dashed #b8c9c9;
+  margin: 20px;
+}
     </style>
   </head>
   <body>
@@ -87,6 +137,34 @@
   <img src="car.png" alt="pixelated red car">
   <span class="back-text">Go back?</span>
 </a>
+<div class="blog">
+
+  <div class="sidebar">
+    <h3>Archives</h3>
+    <p><span>› GBDA hot takes</span></p>
+    <p class="small">Oct 22, 2026</p>
+  </div>
+
+  <div class="posts">
+
+    <p class="date">November 29, 2026</p>
+    <h2>Sunrise on the weeping</h2>
+    <p>I just watched the new hunger games movie, and let me say, not a single piece of mascara stayed on my eyelashes by the end of it. That was until I saw Peeta's wig. #traumatized.</p>
+    <p class="more"><span>read more ›</span></p>
+
+    <hr>
+
+    <p class="date">November 26, 2026</p>
+    <h2>Top 13 best takeout places ever.</h2>
+    <ol>
+      <li>taco bell</li>
+      <li>taco bell</li>
+      <li>tacobell</li>
+    </ol>
+    <p class="more"><span>read more ›</span></p>
+
+  </div>
+</div>
     <!-- (c) Music code by isntshelovely (https://layouts.spacehey.com/layout?id=105715) -->
 <iframe
     width="0"
