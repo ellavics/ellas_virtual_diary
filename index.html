@@ -1,205 +1,222 @@
 <!DOCTYPE html>
 <html lang="en-ca">
-<head>
+  <head>
     <meta charset="UTF-8">
     <title>Ella's Online Diary</title>
+    <!-- AI Disclosure Statement -->
+    <!-- I used Claude AI to help me create animations, buttons, and to place images with text on top of another image. I also used it to help me state a specific font type that wasnt compatible with Net Net using a ttf file. -->
     <style>
       @font-face {
-  font-family: pfpixel;
-  src: url("pfpixelscript.ttf") format("truetype");
-}
-
-@font-face {
-  font-family: cafesweet;
-  src: url("cafesweet.ttf") format("truetype");
-}
-
-        html {
-            font-size: 16px;
-        }
-
-        body {
-            background: linear-gradient(white 30%, lavenderblush);
-            color: #5b3e22;
-            font-family: 'cafesweet';
-            font-size: 80%;
-            margin: 0;
-            padding: 0;
-          min-height: 100vh;
-       animation: page-fade-in 5s ease forwards;
-}
-/* Claude for Animation*/
-@keyframes page-fade-in {
-     0%   { opacity: 0; }
-    100% { opacity: 1; }
-}
-
-        a {
-            text-decoration: none;
-            color: rosybrown;
-        }
-
-        a:hover {
-            text-decoration: underline;
-        }
-
-        h1, h2, h3 {
-            font-weight: 100;
-        }
-
-        h2 {
-            font-family: 'cafesweet';
-            font-weight: 500;
-            text-align: left;
-            font-size: .85rem;
-        }
-
-        hr {
-            border: transparent;
-            border-top: 1.2px #5b3e22 dotted;
-        }
-
-        #ascii-bg {
-            position: fixed;
-            top: 50%;
-            right: 100px;
-            transform: translateY(-50%);
-            margin: 0;
-            font-family: 'cafesweet';
-            font-size: 12px;
-            line-height: 1.3;
-            letter-spacing: 0;
-            color: #5b3e22;
-            opacity: 0.25;
-        }
-.description-col {
-    width: 190px;
-    flex-shrink: 0;
-
-    position: absolute;
-    top: 50%;
-    left: 50%;
-
-    transform: translate(-50%, -50%);
-    margin-left: -325px;
-
-    text-align: left;
-    font-family: cafesweet;
-    color: #806451;
-} 
-
-.description-col h2 {
-    font-size: 1rem;
-    font-weight: 500;
-    margin-bottom: 10px;
-}
-      .center-image {
-    position: fixed;
-    top: 55%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-}
-
-.center-image img {
-    width: 300px;
-    height: auto;
-}
-      .top-image {
-    position: absolute;
-    width: 300px;
-    height: auto;
-    top: 45%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-}
-      .right-column {
-    position: absolute;
-    top: 50%;
-    left: 110%;
-    flex-direction: column;
-    transform: translateY(-50%);
-    display: flex;
-   
-    align-items: center;
-    gap: 15px;
-}
-
-.right-column img {
-    width: 150px;
-    height: auto;
-}
-    .curve-top {
-    transform: translateX(-45px);
-}
-
-.curve-middle {
-    transform: translateX(0);
-}
-
-.curve-bottom {
-    transform: translateX(-45px);
-}
-      a img:hover {
-  opacity: 0.8;
-}
-   .aboutme {
-  position: relative;
-  display: inline-block;
-} 
-      
-.aboutme-text {
-   position: absolute;
-    top: -15%;
-    left: 25%;
-    transform: translate(-50%, -50%);
-    width: 100%;
-    text-align: center;
-    opacity: 0;
-    transition: 0.2s;
-   font-family: 'pfpixel', monospace;
-    font-size: 0.8rem;
-  white-space: nowrap;
-}
-
-.aboutme:hover .aboutme-text {
- opacity: 1;
-}
-      .blog-text {
-  top: 10%;
-  left: 50%;
-  position: absolute;
-  transform: translate(-50%, -50%);
-  width: 100%;
-  text-align: center;
-  opacity: 0;
-  transition: 0.2s;
-  font-family: 'pfpixel', monospace;
-  font-size: 0.8rem;
+        font-family: pfpixel;
+        src: url("pfpixelscript.ttf") format("truetype");
       }
-      
-.gallery-text {
- top: 10%;
-  left: 25%;
-  position: absolute;
-  transform: translate(-50%, -50%);
-  width: 100%;
-  text-align: center;
-  opacity: 0;
-  transition: 0.2s;
-  font-family: 'pfpixel', monospace;
-  font-size: 0.8rem;
-}
 
-.aboutme:hover .blog-text,
-.aboutme:hover .gallery-text {
-  opacity: 1;
-}
-      
+      @font-face {
+        font-family: cafesweet;
+        src: url("cafesweet.ttf") format("truetype");
+      }
+
+      html {
+        font-size: 16px;
+      }
+
+      body {
+        background: linear-gradient(white 30%, lavenderblush);
+        color: #5b3e22;
+        font-family: 'cafesweet';
+        font-size: 80%;
+        margin: 0;
+        padding: 0;
+        min-height: 100vh;
+        animation: page-fade-in 5s ease forwards;
+      }
+
+      /* Claude for Animation*/
+      @keyframes page-fade-in {
+        0% {
+          opacity: 0;
+        }
+
+        100% {
+          opacity: 1;
+        }
+      }
+
+      a {
+        text-decoration: none;
+        color: rosybrown;
+      }
+
+      a:hover {
+        text-decoration: underline;
+      }
+
+      h1,
+      h2,
+      h3 {
+        font-weight: 100;
+      }
+
+      h2 {
+        font-family: 'cafesweet';
+        font-weight: 500;
+        text-align: left;
+        font-size: .85rem;
+      }
+
+      hr {
+        border: transparent;
+        border-top: 1.2px #5b3e22 dotted;
+      }
+
+      #ascii-bg {
+        position: fixed;
+        top: 50%;
+        right: 100px;
+        transform: translateY(-50%);
+        margin: 0;
+        font-family: 'cafesweet';
+        font-size: 12px;
+        line-height: 1.3;
+        letter-spacing: 0;
+        color: #5b3e22;
+        opacity: 0.25;
+      }
+
+      .description-col {
+        width: 190px;
+        flex-shrink: 0;
+
+        position: absolute;
+        top: 50%;
+        left: 50%;
+
+        transform: translate(-50%, -50%);
+        margin-left: -325px;
+
+        text-align: left;
+        font-family: cafesweet;
+        color: #806451;
+      }
+
+      .description-col h2 {
+        font-size: 1rem;
+        font-weight: 500;
+        margin-bottom: 10px;
+      }
+
+      .center-image {
+        position: fixed;
+        top: 55%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+      }
+
+      .center-image img {
+        width: 300px;
+        height: auto;
+      }
+
+      .top-image {
+        position: absolute;
+        width: 300px;
+        height: auto;
+        top: 45%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+      }
+
+      .right-column {
+        position: absolute;
+        top: 50%;
+        left: 110%;
+        flex-direction: column;
+        transform: translateY(-50%);
+        display: flex;
+
+        align-items: center;
+        gap: 15px;
+      }
+
+      .right-column img {
+        width: 150px;
+        height: auto;
+      }
+
+      .curve-top {
+        transform: translateX(-45px);
+      }
+
+      .curve-middle {
+        transform: translateX(0);
+      }
+
+      .curve-bottom {
+        transform: translateX(-45px);
+      }
+
+      a img:hover {
+        opacity: 0.8;
+      }
+
+      .aboutme {
+        position: relative;
+        display: inline-block;
+      }
+
+      .aboutme-text {
+        position: absolute;
+        top: -15%;
+        left: 25%;
+        transform: translate(-50%, -50%);
+        width: 100%;
+        text-align: center;
+        opacity: 0;
+        transition: 0.2s;
+        font-family: 'pfpixel', monospace;
+        font-size: 0.8rem;
+        white-space: nowrap;
+      }
+
+      .aboutme:hover .aboutme-text {
+        opacity: 1;
+      }
+
+      .blog-text {
+        top: 10%;
+        left: 50%;
+        position: absolute;
+        transform: translate(-50%, -50%);
+        width: 100%;
+        text-align: center;
+        opacity: 0;
+        transition: 0.2s;
+        font-family: 'pfpixel', monospace;
+        font-size: 0.8rem;
+      }
+
+      .gallery-text {
+        top: 10%;
+        left: 25%;
+        position: absolute;
+        transform: translate(-50%, -50%);
+        width: 100%;
+        text-align: center;
+        opacity: 0;
+        transition: 0.2s;
+        font-family: 'pfpixel', monospace;
+        font-size: 0.8rem;
+      }
+
+      .aboutme:hover .blog-text,
+      .aboutme:hover .gallery-text {
+        opacity: 1;
+      }
     </style>
-</head>
-<body>
-   <!-- (c) ascii design from ttps://emojidb.org/symbols-emojis) -->
-<pre id="ascii-bg">
+  </head>
+  <body>
+    <!-- (c) ascii design from ttps://emojidb.org/symbols-emojis) -->
+    <pre id="ascii-bg">
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣠⠀⠀⠀⡠⠴⠒⠋⠉⠉⠙⠡⣒⡢⢄⡀
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣿⢀⡴⠊⠀⠀⠀⠀⠀⠀⠀⠀⠀⠑⠤⡘⠣⣄
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣸⠋⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠒⠤⡑⡄
@@ -240,44 +257,39 @@
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠘⢳⠦⡀
     </pre>
     <div class="description-col">
-    <h2>welcome to my corner ⊹ ࣪ ˖</h2>
+      <h2>welcome to my corner ⊹ ࣪ ˖</h2>
       <hr>
       <h2>looks like you were curious about my space! Here lies everything that interests me, the good and bad. I tend to rarely share my thoughts in person, so I might as well bare my soul to the internet, an infinite audience.</h2>
     </div>
-  <div class="center-image">
-    <img src="clouds.gif" alt="Clouds">
-     <img src="download20261103160311.png" class="top-image" alt="Ella Pixelated">
-    <div class="right-column">
-   <div class="aboutme">
-     
-    <a href="about-me.html">
-      <img src="laptop.jpg" class="curve-top" alt="Pixelated Laptop">
-    </a>
-    <span class="aboutme-text">About Me</span>
-  </div>
+    <div class="center-image">
+      <img src="clouds.gif" alt="Clouds">
+      <img src="download20261103160311.png" class="top-image" alt="Ella Pixelated">
+      <div class="right-column">
+        <div class="aboutme">
 
-  <div class="aboutme">
-    <a href="wip.html">
-      <img src="image-removebg-preview.png" class="curve-middle" alt="Pixelated Book">
-    </a>
-    <span class="blog-text">Blog</span>
-  </div>
+          <a href="about-me.html">
+            <img src="laptop.jpg" class="curve-top" alt="Pixelated Laptop">
+          </a>
+          <span class="aboutme-text">About Me</span>
+        </div>
 
-  <div class="aboutme">
-    <a href="wip.html">
-      <img src="camera.png" class="curve-bottom" alt="Pixelated Camera">
-    </a>
-    <span class="gallery-text">Gallery</span>
-  </div>
-</div>
-</div>
-  <!-- (c) Music code by isntshelovely (https://layouts.spacehey.com/layout?id=105715) -->
-  <iframe
-    width="0"
-    height="0"
-    src="https://www.youtube.com/embed/7uxjK7xdkyg?autoplay=1&loop=1&playlist=7uxjK7xdkyg"
-    allow="autoplay"
-    style="display: none;">
-</iframe>
-</body>
+        <div class="aboutme">
+          <a href="wip.html">
+            <img src="image-removebg-preview.png" class="curve-middle" alt="Pixelated Book">
+          </a>
+          <span class="blog-text">Blog</span>
+        </div>
+
+        <div class="aboutme">
+          <a href="wip.html">
+            <img src="camera.png" class="curve-bottom" alt="Pixelated Camera">
+          </a>
+          <span class="gallery-text">Gallery</span>
+        </div>
+      </div>
+    </div>
+    <!-- (c) Music code by isntshelovely (https://layouts.spacehey.com/layout?id=105715) -->
+    <iframe width="0" height="0" src="https://www.youtube.com/embed/7uxjK7xdkyg?autoplay=1&loop=1&playlist=7uxjK7xdkyg" allow="autoplay" style="display: none;">
+    </iframe>
+  </body>
 </html>
