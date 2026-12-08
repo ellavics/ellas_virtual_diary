@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <title>Ella's Online Diary</title>
     <!-- AI Disclosure Statement -->
-    <!-- I used Claude AI to help me create animations, buttons, and to place images with text on top of another image. I also used it to help me state a specific font type that wasnt compatible with Net Net using a ttf file. -->
+    <!-- I used Claude AI to help me create animations, buttons, and to place text on top of images. I also used it to help me state a specific font type that wasnt compatible with Net Net using a ttf files. -->
     <style>
       @font-face {
         font-family: pfpixel;
@@ -26,12 +26,17 @@
         font-family: 'cafesweet';
         font-size: 80%;
         margin: 0;
-        padding: 0;
         min-height: 100vh;
         animation: page-fade-in 5s ease forwards;
       }
 
-      /* Claude for Animation*/
+ /*
+      Code copied from: https://claude.ai
+      Author: Claude
+      Name: Page fade-in animation
+      Description: Fades the whole page in when it loads
+      Date retrieved: November 30th, 2026
+      */
       @keyframes page-fade-in {
         0% {
           opacity: 0;
@@ -49,12 +54,6 @@
 
       a:hover {
         text-decoration: underline;
-      }
-
-      h1,
-      h2,
-      h3 {
-        font-weight: 100;
       }
 
       h2 {
@@ -85,21 +84,16 @@
 
       .description-col {
         width: 190px;
-        flex-shrink: 0;
-
         position: absolute;
         top: 50%;
         left: 50%;
-
         transform: translate(-50%, -50%);
         margin-left: -325px;
-
         text-align: left;
         font-family: cafesweet;
-        color: #806451;
       }
-
-      .description-col h2 {
+      
+            .description-col h2 {
         font-size: 1rem;
         font-weight: 500;
         margin-bottom: 10px;
@@ -116,7 +110,7 @@
         width: 400px;
         height: auto;
       }
-
+      
       .top-image {
         position: absolute;
         width: 300px;
@@ -132,7 +126,6 @@
         left: 110%;
         flex-direction: column;
         transform: translateY(-50%);
-        display: flex;
         align-items: center;
         gap: 15px;
       }
@@ -213,7 +206,13 @@
     </style>
   </head>
   <body>
-    <!-- (c) ascii design from ttps://emojidb.org/symbols-emojis) -->
+ <!--
+    Code copied from: https://emojidb.org/symbols-emojis
+    Author: emojidb.org
+    Name: ASCII art design
+    Description: Braille ASCII art used as the faded background drawing
+    Date retrieved: November 30th, 2026
+    -->
     <pre id="ascii-bg">
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣠⠀⠀⠀⡠⠴⠒⠋⠉⠉⠙⠡⣒⡢⢄⡀
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣿⢀⡴⠊⠀⠀⠀⠀⠀⠀⠀⠀⠀⠑⠤⡘⠣⣄
@@ -257,7 +256,7 @@
     <div class="description-col">
       <h2>welcome to my corner ⊹ ࣪ ˖</h2>
       <hr>
-      <h2>looks like you were curious about my space! Here lies everything that interests me, the good and bad. I tend to rarely share my thoughts in person, so I might as well bare my soul to the internet, an infinite audience.</h2>
+      <h2>looks like you were <strong>curious</strong> about my space! Here lies everything that interests me, the good and bad. I tend to rarely share my thoughts in person, so I might as well <em>bare my soul</em> to the internet, an infinite audience.</h2>
     </div>
     <div class="center-image">
       <img src="clouds.gif" alt="Clouds">
@@ -286,7 +285,13 @@
         </div>
       </div>
     </div>
-    <!-- (c) Music code by isntshelovely (https://layouts.spacehey.com/layout?id=105715) -->
+   <!--
+    Code copied from: https://layouts.spacehey.com/layout?id=105715
+    Author: isntshelovely
+    Name: Music code
+    Description: Hidden YouTube iframe that autoplays and loops a song
+    Date retrieved: December 1st, 2026
+    -->
     <iframe width="0" height="0" src="https://www.youtube.com/embed/7uxjK7xdkyg?autoplay=1&loop=1&playlist=7uxjK7xdkyg" allow="autoplay" style="display: none;">
     </iframe>
   </body>
