@@ -20,8 +20,6 @@
       font-size: 80%;
       display: flex;
       flex-direction: column;
-      justify-content: center;
-      align-items: center;
       gap: 16px;
       margin: 0;
       padding: 0;
@@ -93,6 +91,30 @@
   z-index: 2;
   margin: 40px 0;   
 }
+.title-box {
+  position: absolute;
+  top: 30px;
+  left: 49.5%;
+  transform: translateX(-50%);
+  width: 90%;
+  max-width: 660px;
+  box-sizing: border-box;
+  margin: 0;
+  background: #e6fffd;
+  border: 2px dashed #b8c9c9;
+  border-radius: 20px;
+  padding: 10px 20px;
+  text-align: center;
+  z-index: 2;
+}
+
+.title-box h1 {
+  margin: 0;
+  font-family: 'pfpixel';
+  font-weight: 500;
+  font-size: 1.6rem;
+  text-align: left;
+}
 
 .sidebar, .posts {
   background: #e6fffd;
@@ -123,6 +145,9 @@
 
 .more {
   text-align: right;
+  text-decoration: underline;
+   text-underline-offset: 3px;
+  text-decoration-color: #b8c9c9;
 }
 
 hr {
@@ -137,8 +162,11 @@ hr {
   <img src="car.png" alt="pixelated red car">
   <span class="back-text">Go back?</span>
 </a>
+    <div class="title-box">
+    <h1>My blog</h1>
+  </div>
 <div class="blog">
-
+  
   <div class="sidebar">
     <h3>Archives</h3>
     <p><span>› GBDA hot takes</span></p>
@@ -149,19 +177,19 @@ hr {
 
     <p class="date">November 29, 2026</p>
     <h2>Sunrise on the weeping</h2>
-    <p>I just watched the new hunger games movie, and let me say, not a single piece of mascara stayed on my eyelashes by the end of it. That was until I saw Peeta's wig. #traumatized.</p>
-    <p class="more"><span>read more ›</span></p>
+    <p>I just watched the new hunger games movie, and let me say, not a single piece of mascara stayed on my eyelashes by the end of it. That was until I saw Peeta's wig. #traumatized...</p>
+<p class="more"><a href="wip.html">read more ›</a></p>
 
     <hr>
 
     <p class="date">November 26, 2026</p>
-    <h2>Top 13 best takeout places ever.</h2>
+    <h2>Top 10 best takeout places ever.</h2>
     <ol>
-      <li>taco bell</li>
-      <li>taco bell</li>
-      <li>tacobell</li>
+      <li>Taco bell</li>
+      <li>Taco bell</li>
+      <li>Taco bell...</li>
     </ol>
-    <p class="more"><span>read more ›</span></p>
+<p class="more"><a href="wip.html">read more ›</a></p>
 
   </div>
 </div>
